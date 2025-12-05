@@ -1,0 +1,6 @@
+幫我將下列的Youtube頻道的最新的5個影片下載回來成為mp4，下面是程式的大綱
+1.使用Python
+2.使用venv不要弄髒我的環境
+3.將程式寫在單一的.py中，不要多個檔案
+4.將下載回來的影片放在 ~/LAB/Cursor/cursor_test1/Download/ 資料夾中
+https://www.youtube.com/@ByteByteGo/video
